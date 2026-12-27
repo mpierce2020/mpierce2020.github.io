@@ -24,11 +24,11 @@ author:
   avatar           : "Pierce, Max '26 PhD 04 1x1.jpg"
   name             : "Max Pierce"
   pronouns         : # example: "she/her"  
-  bio              : "Doctoral candidate in mechanical engineering"
-  location         : "Cambridge, MA"
-  employer         : "Massachusetts Institute<br> of Technology"
+  bio              : "Postdoctoral Scholar"
+  location         : "Falmouth, MA"
+  employer         : "Woods Hole Oceanographic Institution"
   uri              : # URL
-  email            : "mp2020@mit.edu" 
+  email            : "max.pierce@whoi.edu" 
   cv               : "https://mpierce2020.github.io/files/Pierce_Resume_Jan2025.pdf"
 
   # Academic websites
