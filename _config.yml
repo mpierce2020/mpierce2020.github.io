@@ -26,7 +26,7 @@ author:
   pronouns         : # example: "she/her"  
   bio              : "Postdoctoral Scholar"
   location         : "Falmouth, MA"
-  employer         : "Woods Hole Oceanographic Institution"
+  employer         : "Woods Hole Oceanographic<br> Institution"
   uri              : # URL
   email            : "max.pierce@whoi.edu" 
   cv               : "https://mpierce2020.github.io/files/Pierce_CV_Dec26_PersonalInfoRedacted.pdf"
